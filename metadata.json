@@ -1,0 +1,6 @@
+{
+  "name": "City Hospital",
+  "description": "A premium hospital appointment booking website with professional medical UI, specialist doctors, and 24/7 emergency services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
